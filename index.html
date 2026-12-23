@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>My Personal Portfolio</title>
+
+	<link rel="stylesheet" href="style.css">
+	<style>
+		.{
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+			font-family: Arial, sans-serif;
+			scroll-behavior: smooth;
+		}
+		body{
+			background:#f4f8ff;
+			color:#222;
+		}
+		/*Header{
+	background: #0755b5;
+	color:white;
+	padding: 20px 8%
+	display: flex;
+	justify-content:space-between;
+	align-iteam: center;
+
+		}
+		header h2{
+	font-size:26px;
+
+		}
+		nav a {
+	color: white;
+	text-decoration: none;
+	margin-left: 20px
+	font-size: 15px
+
+		}
+		nav a:hover{
+	color:#b8dcff;
+		}
+		/*Hero */
+		.hero{
+			min-height: 450px;
+			padding: 60px 10%;
+			display: flex;
+			align-iteams:center;
+			justify-content: space-between;
+			gap: 30px;
+			background:white;
+
+		}
+		.hero-text{
+			max-width: 550px;
+		}
+		.hero-text h1 {
+			font-size: 40px;
+			margin-bottom: 15px;
+
+		}
+		.hero-text h1 span {
+			color: #0755b5
+		}
+		.hero-text h3 {
+			color: #555;
+			margin-bottom: 15px;
+		}
+		.hero-text p {
+			line-height: 1.8;
+			margin-bottom: 25px;
+		}
+		.btn {
+			background: #0755b5;
+			color: white;
+			padding: 12px 25px;
+			text-decoration: none;
+			border-radius: 5px;
+
+		}
+		.btn: hover {
+			 background: #003c85;
+		}
+		/*profile */
+		.profile img {
+			width: 260px;
+			height: 280px;
+			object-fit: cover;
+			border: 6px solid #dcecff;
+			border-radius: 15px;
+		}
+		/*Common section */
+		.section {
+			padding: 55px 10%;
+			text-align: center;
+		}
+		.section h2 {
+			color: #0755b5;
+			font-size: 30px;
+			margin-bottom: 25px;
+
+		}
+		.about-tet {
+			max-width: 750px;
+			margin: auto;
+			line-height: 1.8;
+		}
+		/*Details */
+		.details {
+			background:white;
+			margin-top: 25pz;
+			padding: 25px;
+			border-radius: 10px;
+			display: grid;
+			grid-template-colomns: 1 fr 1 fr;
+			gap: 20px;
+			text-align: left;
+			box-shadow: 0 3px 12px #dce5f2;
+
+		}
+		/*Skills Cards */
+		.cards {
+			display: grid;
+			grid-template-columns:repeat(5,1fr);
+			gap: 15px;
+
+		}
+		.card {
+			background: white;
+			padding: 30px 12px;
+			border-radius: 10px;
+			border-bottom: 4px solid #0755b5;
+			box-shadow: 0 3px 12px #dce5f2;
+			transition: 0.3s;
+
+		}
+		.card:hover {
+			transform: translateY(-8px);
+			bckground: #e8f2ff;
+
+		}
+		.card p {
+			font-size: 13px;
+
+		}
+		/* Qualification */
+		.qualification {
+			background: white;
+			max-width: 700px;
+			margin: auto;
+			padding: 250px;
+			text-align: left;
+			border-radius: 10px;
+			line-height: 2.5;
+			b0x-shadow: 0 3px 12px #dce5f2;
+
+		}
+		/*gallery */
+		.gallery {
+			display: flex;
+			justify-content: center;
+			gap: 20px;
+			flex-wrap: wrap;
+		}
+		.gallry img {
+			width: 250px;
+			height: 180px;
+			object-fit: cover;
+			border-radius: 10px;
+			border: 3px solid white;
+			box-shadow: 0 3px 10px #ccd9ec;
+		}
+		/*Contact*/
+		#contact {
+			background: white;
+			linw-height: 2.2;
+		}
+		/* Footer*/
+		footer {
+			background: #0755b5;
+			color: white;
+			text-align: center;
+			padding: 20px;
+		}
+		/*Responsive*/
+		@media(max-width:900px) {
+			.cards {
+				 grid-template-coloumns:repeat(2,1 fr);
+
+			}
+			.hero {
+				flex-direction-coloumn-reverse;text-align: cenrer;
+			}
+			header {
+				flex-direction: coloumn; gap: 15px;
+			}
+			@media (max-width: 500px) {
+				nav a
+			}
+			margin: 5px;
+			display: inline-block;
+		}
+		.details {
+			grid-template-coloumn: 1 fr;
+		}
+		.hero-text h1 {
+			font-size: 30px;
+		}
+	}
+	</style>
+</head>
+<body>
+	<!--Header-->
+	<header>
+		<h2>My Portfolio</h2><nav>
+			<a href="#home">Home</a>
+			<a href="#about">about</a>
+			<a href="#skills">Skills</a>
+			<a href="#gallery">Gallery</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+	<!--Home Section-->
+	<section class ="hero" id="home">
+		<div class="hero-text">
+			<h1>Hello,i'm <span>puja sinha</span></h1>
+			<h3>student | Web Developer</h3>
+			<p>Welcome to my personl portfolio website.
+				I am passionate about learning technology
+				  and developing creative websites.
+				</p>
+				<a href="#about"class="btn">Know More</a>
+			</div>
+			<div> class="profile">
+				<img scr="profile.jpg"alt="My Profile Photo">
+			</div>
+		</section>
+		<!--About Section-->
+		<section class="section"id="about">
+			<h2>About Me</h2>
+			<p class="about-text">
+				My name is puja sinha. I love learning computer
+				technology,programming and web development.
+			</p>
+			<div class="details">
+				<p><b>Name:</b>puja sinha</p>
+				<p><b>Father's Name:</b>sudhir kumar sinha</p>
+				<p><b>Address:</b>Dehri On Sone</p>
+				<p><b>Email:</b>sinhapujasp582@gmail.com</p>
+				<p><b>Phone:</b>9709828668</p>
+				<p><b>Date of Birth:</b>01/12/2000</p>
+			</div>
+		</section>
+		<!--Skills Section-->
+		<section class="section"id="skills">
+			<h2>My skills</h2>
+			<div class="cards">
+				]<div class="cards">
+					<h3>HTML</h3>
+					<p>web Page structure</p>
+				</div>
+				<div class="card">
+					<h3>JavaScript</h3>
+					<p>Web development</p>
+				</div>
+				<div class="card">
+					<h3>Ms Excel</h3>
+					<p>Data Management</p>
+				</div>
+				<div class="card">
+					<h3>C programming</h3>
+					<p>Programming Logic</p>
+				</div>
+			</div>
+				</section>
+				<!--Qualification-->
+				<section class="section">
+					<h2>My Qualification</h2>
+					<div class="qualification">
+						<p><b>10th:</b>RPS HIGH SCHOOL</p>
+						<P><b>12th:</b>JLN COLLEGE</P>
+						<P><b>Graduation:</b>VEER KUNWAR SINGH UNIVERSITY ARA</P>
+						<p><b>Computer Course:</b>ADCA</p>
+					</div>
+				</section>
+				<!--Gallery-->
+				<section class="section"id="gallery">
+					<h2>My Gallery</h2>
+					<div class="gallery">
+						<img scr="photo 1.jpg"alt="Gallery Photo 1">
+						img scr="photo 2.jpg" alt="Gallery photo 2">
+						img scr="photo 3.jpg" alt="Gallery photo 3">
+						</div>
+						</section>
+						<!--Contact-->
+						<section class="section"id="contact">
+						<h2>Contact Me</h2>
+						<p>Email:sinhapujasp5822gmail.com</p>
+						<p>Phone:9709828668</p>
+						<p>Location:Bihar,India</p>
+						</section>
+						<!--Footer-->
+						<footer>
+							<p>2026 My Portfolio | Designed by puja sinha</p>
+						</footer>
+					</body>
+					</html>
+
+
+
+				
+
+					
+				
+			
+	
+
+			
+
+
+
+
